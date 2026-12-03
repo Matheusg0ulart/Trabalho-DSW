@@ -319,12 +319,12 @@
                 const isAtrasado = d.prazoEnvio < '2026-10-20' && (d.situacao === 'Aguardando Cliente' || d.situacao === 'Solicitado');
 
                 return `
-                    <tr style="${isAtrasado ? 'background-color: #fffaf0;' : ''}">
+                    <tr class="${isAtrasado ? 'overdue-row' : ''}">
                         <td>
                             <strong>${window.AdminUI.escapeHtml(emp ? emp.nomeFantasia : 'Empresa')}</strong>
                         </td>
                         <td>
-                            <strong style="color: var(--navy-900); font-size: 0.88rem;">${window.AdminUI.escapeHtml(d.nome)}</strong><br>
+                            <strong style="color: var(--text-primary); font-size: 0.88rem;">${window.AdminUI.escapeHtml(d.nome)}</strong><br>
                             <span style="font-size: 0.74rem; color: var(--text-muted);">${d.observacoes || ''}</span>
                         </td>
                         <td><span class="badge-tag" style="font-size: 0.7rem;">${d.categoria}</span></td>

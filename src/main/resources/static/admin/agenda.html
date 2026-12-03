@@ -28,7 +28,7 @@
         }
 
         .cal-header-cell {
-            background-color: #f8fafc;
+            background-color: var(--calendar-header-bg);
             padding: 12px;
             text-align: center;
             font-weight: 700;
@@ -38,7 +38,7 @@
         }
 
         .cal-day-cell {
-            background-color: #ffffff;
+            background-color: var(--calendar-bg);
             min-height: 95px;
             padding: 8px;
             display: flex;
@@ -48,16 +48,16 @@
         }
 
         .cal-day-cell:hover {
-            background-color: #f8fafc;
+            background-color: var(--surface-inset);
         }
 
         .cal-day-cell.other-month {
-            background-color: #fdfdfd;
+            background-color: var(--calendar-outside-bg);
             opacity: 0.45;
         }
 
         .cal-day-cell.today {
-            background-color: #f0f7ff;
+            background-color: var(--calendar-today-bg);
             border: 2px solid var(--primary);
         }
 
@@ -84,7 +84,7 @@
         .cal-event-pill.imposto { background: var(--primary-light); color: var(--primary); }
         .cal-event-pill.folha { background: var(--info-light); color: var(--info); }
         .cal-event-pill.servico { background: var(--purple-light); color: var(--purple); }
-        .cal-event-pill.parcelamento { background: var(--warning-light); color: #b45309; }
+        .cal-event-pill.parcelamento { background: var(--warning-light); color: var(--warning-strong); }
     </style>
 </head>
 <body class="admin-body">
@@ -412,7 +412,7 @@
                 const isAtrasado = ev.data < '2026-10-20' && ev.situacao !== 'Concluído' && ev.situacao !== 'Concluída' && ev.situacao !== 'Paga';
 
                 return `
-                    <tr style="${isAtrasado ? 'background-color: #fffaf0;' : ''}">
+                    <tr class="${isAtrasado ? 'overdue-row' : ''}">
                         <td>
                             <strong style="color: ${isAtrasado ? 'var(--danger)' : 'var(--text-primary)'}; font-size: 0.9rem;">
                                 ${window.AdminUI.formatDate(ev.data)}
@@ -421,7 +421,7 @@
                         </td>
                         <td><span class="badge-tag" style="font-size: 0.7rem;">${ev.categoria}</span></td>
                         <td>
-                            <strong style="color: var(--navy-900); font-size: 0.88rem;">${window.AdminUI.escapeHtml(ev.titulo)}</strong>
+                            <strong style="color: var(--text-primary); font-size: 0.88rem;">${window.AdminUI.escapeHtml(ev.titulo)}</strong>
                         </td>
                         <td><span style="font-size: 0.8rem; color: var(--text-secondary);">${window.AdminUI.escapeHtml(ev.detalhes)}</span></td>
                         <td>

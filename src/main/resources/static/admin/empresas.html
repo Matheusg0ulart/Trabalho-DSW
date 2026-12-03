@@ -250,7 +250,7 @@
                     </div>
                     <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border-color);">
                         <strong style="font-size: 0.85rem; display: block; margin-bottom: 4px;">Observações Contábeis Internas:</strong>
-                        <p id="detObservacoes" style="font-size: 0.82rem; color: var(--text-secondary); background: #f8fafc; padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);"></p>
+                        <p id="detObservacoes" style="font-size: 0.82rem; color: var(--text-secondary); background: var(--surface-inset); padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);"></p>
                     </div>
                 </div>
 
@@ -513,7 +513,7 @@
                         <strong style="color: var(--text-primary); font-size: 0.92rem;">${window.AdminUI.escapeHtml(e.nomeFantasia)}</strong><br>
                         <span style="font-size: 0.78rem; color: var(--text-muted);">${window.AdminUI.escapeHtml(e.razaoSocial)}</span>
                     </td>
-                    <td><code style="background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.8rem;">${window.AdminUI.escapeHtml(e.cnpj)}</code></td>
+                    <td><code style="background: var(--surface-code); color: var(--text-primary); padding: 2px 6px; border-radius: 4px; font-size: 0.8rem;">${window.AdminUI.escapeHtml(e.cnpj)}</code></td>
                     <td>
                         <span class="badge-tag ${e.regimeTributario === 'Simples Nacional' ? 'gold-tag' : ''}">
                             ${e.regimeTributario}

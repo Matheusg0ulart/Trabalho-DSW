@@ -368,7 +368,7 @@
                 const isAtrasada = n.situacao === 'Atrasada' || (n.dataPrevista < '2026-10-20' && n.situacao !== 'Emitida');
 
                 return `
-                    <tr style="${isAtrasada ? 'background-color: #fffaf0;' : ''}">
+                    <tr class="${isAtrasada ? 'overdue-row' : ''}">
                         <td>
                             <strong>${window.AdminUI.escapeHtml(emp ? emp.nomeFantasia : 'Empresa')}</strong>
                         </td>

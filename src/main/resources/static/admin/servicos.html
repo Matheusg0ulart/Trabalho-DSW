@@ -367,9 +367,9 @@
                 else if (s.prioridade === 'Alta') prioridadeBadge = `<span class="status-badge pendente" style="font-size: 0.7rem;">ALTA</span>`;
 
                 return `
-                    <tr style="${isAtrasado ? 'background-color: #fffaf0;' : ''}">
+                    <tr class="${isAtrasado ? 'overdue-row' : ''}">
                         <td>
-                            <strong style="color: var(--navy-900); font-size: 0.92rem;">${window.AdminUI.escapeHtml(s.titulo)}</strong><br>
+                            <strong style="color: var(--text-primary); font-size: 0.92rem;">${window.AdminUI.escapeHtml(s.titulo)}</strong><br>
                             <span style="font-size: 0.76rem; color: var(--text-muted);">${window.AdminUI.escapeHtml(s.descricao)}</span>
                         </td>
                         <td><strong>${window.AdminUI.escapeHtml(emp ? emp.nomeFantasia : 'Geral')}</strong></td>

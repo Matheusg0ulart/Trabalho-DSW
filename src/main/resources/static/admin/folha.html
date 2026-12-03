@@ -250,7 +250,7 @@
                 </div>
 
                 <h4 style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-primary);"><i class="fa-solid fa-list-check"></i> Checklist Demonstrativo da Folha</h4>
-                <div style="display: flex; flex-direction: column; gap: 8px; font-size: 0.84rem; background: #f8fafc; padding: 14px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                <div style="display: flex; flex-direction: column; gap: 8px; font-size: 0.84rem; background: var(--surface-inset); padding: 14px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
                     <label style="display: flex; align-items: center; gap: 8px;"><input type="checkbox" checked disabled> Espelho de ponto e horas extras conferidos</label>
                     <label style="display: flex; align-items: center; gap: 8px;"><input type="checkbox" checked disabled> Cálculo de encargos (INSS, FGTS Digital e IRRF)</label>
                     <label style="display: flex; align-items: center; gap: 8px;"><input type="checkbox" checked disabled> Transmissão dos eventos periódicos ao eSocial (S-1200/S-1210)</label>
@@ -259,7 +259,7 @@
 
                 <div style="margin-top: 16px;">
                     <strong style="font-size: 0.85rem; display: block; margin-bottom: 4px;">Observações do Departamento Pessoal:</strong>
-                    <p id="modalFolhaObs" style="font-size: 0.82rem; color: var(--text-secondary); background: #ffffff; padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);"></p>
+                    <p id="modalFolhaObs" style="font-size: 0.82rem; color: var(--text-secondary); background: var(--bg-card); padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);"></p>
                 </div>
             </div>
             <div class="modal-footer">
@@ -336,7 +336,7 @@
                 const isAtrasada = f.situacao === 'Pendente de Correção' || (f.situacao === 'Aguardando Informações' && f.competencia === '09/2026');
 
                 return `
-                    <tr style="${isAtrasada ? 'background-color: #fffaf0;' : ''}">
+                    <tr class="${isAtrasada ? 'overdue-row' : ''}">
                         <td>
                             <strong>${window.AdminUI.escapeHtml(emp ? emp.nomeFantasia : 'Empresa')}</strong><br>
                             <span style="font-size: 0.74rem; color: var(--text-muted);">${emp ? emp.razaoSocial : ''}</span>

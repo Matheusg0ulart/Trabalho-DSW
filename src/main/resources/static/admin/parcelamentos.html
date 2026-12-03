@@ -195,7 +195,7 @@
                 <button class="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
             </div>
             <div class="modal-body">
-                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 22px; background: #f8fafc; padding: 14px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 22px; background: var(--surface-inset); padding: 14px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
                     <div>
                         <span style="font-size: 0.74rem; color: var(--text-muted); display: block;">Data de Adesão</span>
                         <strong id="modalParcAdesao" style="font-size: 0.9rem;">-</strong>
@@ -304,13 +304,13 @@
                             <strong>${window.AdminUI.escapeHtml(emp ? emp.nomeFantasia : 'Empresa')}</strong>
                         </td>
                         <td>
-                            <strong style="color: var(--navy-900); font-size: 0.88rem;">${p.orgao}</strong>
+                            <strong style="color: var(--text-primary); font-size: 0.88rem;">${p.orgao}</strong>
                         </td>
-                        <td><code style="font-size: 0.8rem; background: #f1f5f9; padding: 2px 6px; border-radius: 4px;">${p.numeroAcordo}</code></td>
+                        <td><code style="font-size: 0.8rem; color: var(--text-primary); background: var(--surface-code); padding: 2px 6px; border-radius: 4px;">${p.numeroAcordo}</code></td>
                         <td>${window.AdminUI.formatDate(p.dataAdesao)}</td>
                         <td>
                             <div style="display: flex; align-items: center; gap: 8px;">
-                                <div style="flex-grow: 1; height: 6px; background: #e2e8f0; border-radius: 3px; overflow: hidden; max-width: 100px;">
+                                <div style="flex-grow: 1; height: 6px; background: var(--border-color); border-radius: 3px; overflow: hidden; max-width: 100px;">
                                     <div style="width: ${pct}%; height: 100%; background: var(--primary);"></div>
                                 </div>
                                 <span style="font-size: 0.78rem; font-weight: 700;">${p.parcelasPagas}/${p.totalParcelas} (${pct}%)</span>

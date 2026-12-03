@@ -359,20 +359,20 @@
                 let vencimentoBadge = `<strong style="color: ${isAtrasada ? 'var(--danger)' : isHoje ? 'var(--warning)' : 'var(--text-primary)'};">${window.AdminUI.formatDate(i.vencimento)}</strong>`;
 
                 return `
-                    <tr style="${isAtrasada ? 'background-color: #fffaf0;' : ''}">
+                    <tr class="${isAtrasada ? 'overdue-row' : ''}">
                         <td>
                             <strong>${window.AdminUI.escapeHtml(emp ? emp.nomeFantasia : 'Empresa')}</strong><br>
                             <span style="font-size: 0.74rem; color: var(--text-muted);">${emp ? emp.regimeTributario : ''}</span>
                         </td>
                         <td>
-                            <strong style="color: var(--navy-900);">${window.AdminUI.escapeHtml(i.tipo)}</strong>
+                            <strong style="color: var(--text-primary);">${window.AdminUI.escapeHtml(i.tipo)}</strong>
                         </td>
                         <td><span class="badge-tag" style="font-size: 0.72rem;">${i.competencia}</span></td>
                         <td>${vencimentoBadge}</td>
                         <td><strong>${window.AdminUI.formatCurrency(i.valor)}</strong></td>
                         <td><span style="font-size: 0.82rem; color: var(--text-secondary);">${i.responsavel}</span></td>
                         <td>
-                            <code style="font-size: 0.75rem; background: #f1f5f9; padding: 2px 6px; border-radius: 4px;">
+                            <code style="font-size: 0.75rem; color: var(--text-primary); background: var(--surface-code); padding: 2px 6px; border-radius: 4px;">
                                 ${i.protocolo || 'Pendente'}
                             </code>
                         </td>
